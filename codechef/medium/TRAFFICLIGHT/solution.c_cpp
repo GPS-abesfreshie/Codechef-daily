@@ -1,0 +1,13 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int G,R,T;
+    cin>>G>>R>>T;
+    if(T%G<G){
+        cout<<"GREEN\n";
+    }
+    else{
+        cout<<"RED\n";
+    }
+}
