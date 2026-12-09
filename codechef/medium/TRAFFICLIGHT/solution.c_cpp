@@ -4,7 +4,7 @@ using namespace std;
 int main() {
     int G,R,T;
     cin>>G>>R>>T;
-    if(T%G<G){
+    if(T%G>R){
         cout<<"GREEN\n";
     }
     else{
