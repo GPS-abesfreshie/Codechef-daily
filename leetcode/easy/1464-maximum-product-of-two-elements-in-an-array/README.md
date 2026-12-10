@@ -51,15 +51,27 @@ Output: 12
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 13.3 MB (beats 78.49%)  
-**Submitted:** 2026-12-10T09:50:47.520Z  
+**Memory:** 13.5 MB (beats 46.62%)  
+**Submitted:** 2026-12-10T09:56:42.782Z  
 
 ```cpp
 class Solution {
 public:
     int maxProduct(vector<int>& nums) {
-        sort(nums.begin(),nums.end());
-        return ((nums[nums.size()-1]-1)*(nums[nums.size()-2]-1));
+        priority_queue<int,vector<int>,greater<int>> p;
+        for(int n : nums){
+            p.push(n);
+            if(p.size()>2){
+                p.pop();
+            }
+        }
+        int a,b;
+        a=p.top();
+        p.pop();
+        b=p.top();
+        return (a-1)*(b-1);
+        // sort(nums.begin(),nums.end());
+        // return ((nums[nums.size()-1]-1)*(nums[nums.size()-2]-1));
     }
 };
 ```
