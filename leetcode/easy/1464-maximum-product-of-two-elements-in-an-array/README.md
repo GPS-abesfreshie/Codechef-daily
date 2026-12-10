@@ -52,7 +52,7 @@ Output: 12
 **Language:** C++  
 **Runtime:** 1 ms (beats 33.64%)  
 **Memory:** 13.3 MB (beats 78.49%)  
-**Submitted:** 2026-12-10T09:45:49.518Z  
+**Submitted:** 2026-12-10T09:45:56.739Z  
 
 ```cpp
 class Solution {
