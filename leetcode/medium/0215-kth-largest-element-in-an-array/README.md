@@ -40,9 +40,9 @@ Output: 4
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8 MB  
-**Submitted:** 2027-01-01T21:25:34.020Z  
+**Runtime:** 26 ms (beats 82.19%)  
+**Memory:** 72.5 MB (beats 44.21%)  
+**Submitted:** 2027-01-01T21:25:38.888Z  
 
 ```cpp
 class Solution {
@@ -50,10 +50,10 @@ public:
     int findKthLargest(vector<int>& nums, int k) {
         priority_queue<int,vector<int>,greater<int>> pq;
         for(int i=0;i<nums.size();i++){
-            if(pq.size()<k){
+            if(i<k){
                 pq.push(nums[i]);
             }
-            if(pq.size()-1==k && pq.top()<nums[i]){
+            if(i>=k && pq.top()<nums[i]){
                 pq.pop();
                 pq.push(nums[i]);
             }
